@@ -1,0 +1,9 @@
+projection;
+strict ( 1 );
+
+define behavior for YC_WALLET_301 alias Wallet
+{
+  use create;
+  use update;
+  use delete;
+}

@@ -1,0 +1,26 @@
+unmanaged implementation in class YBP_WALLET_301 unique;
+strict ( 1 );
+
+define behavior for YI_WALLET_301 alias Wallet
+lock master
+authorization master ( instance )
+etag master CreatedOn
+{
+  create;
+  update;
+  delete;
+
+  field ( readonly ) WalletId, CreatedOn, Balance, StatusCriticality;
+  field ( mandatory ) UserName, Email, Phone;
+
+  mapping for ycit_wallet_301
+  {
+    WalletId  = wallet_id;
+    UserName  = user_name;
+    Email     = email;
+    Phone     = phone;
+    Balance   = balance;
+    Status    = status;
+    CreatedOn = created_on;
+  }
+}

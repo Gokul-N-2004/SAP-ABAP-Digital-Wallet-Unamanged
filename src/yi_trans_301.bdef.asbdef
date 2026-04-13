@@ -1,0 +1,28 @@
+unmanaged implementation in class YBP_TRANS_301 unique;
+strict ( 1 );
+
+define behavior for YI_TRANS_301 alias Transaction
+lock master
+authorization master ( instance )
+etag master TransDate
+{
+  create;
+  update;
+  delete;
+
+  field ( readonly ) TransId, TransDate, TransTime,
+                     Status, TransTypeCriticality, StatusCriticality;
+  field ( mandatory ) WalletId, TransType, Amount;
+
+  mapping for ycit_trans_301
+  {
+    TransId     = trans_id;
+    WalletId    = wallet_id;
+    TransType   = trans_type;
+    Amount      = amount;
+    Description = description;
+    TransDate   = trans_date;
+    TransTime   = trans_time;
+    Status      = status;
+  }
+}

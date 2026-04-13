@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for YCITWallet301'
+define service YUI_WALLET_301 {
+  expose YC_WALLET_301 as Wallet;
+  expose YC_TRANS_301  as Transaction;
+}

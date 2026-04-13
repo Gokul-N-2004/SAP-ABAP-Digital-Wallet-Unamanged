@@ -1,0 +1,9 @@
+projection;
+strict ( 1 );
+
+define behavior for YC_TRANS_301 alias Transaction
+{
+  use create;
+  use update;
+  use delete;
+}
